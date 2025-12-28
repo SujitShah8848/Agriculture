@@ -1,0 +1,80 @@
+{% extends 'marketplace/base.html' %}
+{% load static %}
+{% block title %}Signup page{% endblock %}
+{% block content %}
+
+<div class="bg-gray-100 min-h-screen flex items-center justify-center">
+  <div class="bg-white shadow-md rounded-lg p-8 w-full max-w-md">
+    <h2 class="text-2xl font-bold text-center text-blue-600 mb-6">Create an Account</h2>
+
+    <form method="POST" action="{% url 'signup' %}">
+      {% if messages %}
+  <div class="mt-4">
+    {% for message in messages %}
+      <div 
+        class="p-3 mb-2 rounded text-sm
+        {% if message.tags == 'error' %}bg-red-100 text-red-700
+        {% elif message.tags == 'success' %}bg-green-100 text-green-700
+        {% endif %}">
+        {{ message }}
+      </div>
+    {% endfor %}
+  </div>
+{% endif %}
+
+      {% csrf_token %}
+
+      <div class="mb-4">
+        <label class="block text-gray-700">Username</label>
+        <input type="text" name="username" placeholder="Your username"
+              class="w-full px-4 py-2 border rounded-md" required>
+      </div>
+
+      <div class="mb-4">
+        <label class="block text-gray-700">Email Address</label>
+        <input type="email" name="email" placeholder="you@example.com"
+            class="w-full px-4 py-2 border rounded-md" required>
+      </div>
+
+      <div class="mb-4">
+        <label class="block text-gray-700">Password</label>
+        <input type="password" name="password" placeholder="********"
+              class="w-full px-4 py-2 border rounded-md" required>
+      </div>
+
+      <div class="mb-6">
+        <label class="block text-gray-700">Confirm Password</label>
+        <input type="password" name="confirm_password" placeholder="********"
+              class="w-full px-4 py-2 border rounded-md" required>
+      </div>
+
+      <!-- Role Selection -->
+      <div class="mb-6">
+        <label class="block text-sm font-medium text-gray-700 mb-1">Select Role</label>
+        <select name="role"
+          class="w-full px-4 py-2 border rounded-md bg-white" required>
+          <option value="farmer">Farmer</option>
+          <option value="buyer">Buyer</option>
+        </select>
+      </div>
+
+      <button type="submit"
+        class="w-full bg-blue-500 hover:bg-blue-600 text-white py-2 rounded-md">
+        Sign Up
+      </button>
+    </form>
+
+    {% if messages %}
+      {% for message in messages %}
+        <p class="text-red-500 text-sm mt-2 text-center">{{ message }}</p>
+      {% endfor %}
+    {% endif %}
+
+    <p class="text-sm text-center text-gray-600 mt-4">
+      Already have an account?
+      <a href="{% url 'user_login' %}" class="text-blue-500 hover:underline">Login</a>
+    </p>
+  </div>
+</div>
+
+{% endblock %}

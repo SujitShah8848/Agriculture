@@ -1,0 +1,138 @@
+{% load static %}
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>AgriMarket Nepal</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+</head>
+<body class="bg-white dark:bg-gray-900">
+
+  <!-- Nav Bar -->
+<!-- Nav Bar -->
+<header class="bg-green-700 text-white shadow-md">
+  <div class="max-w-7xl mx-auto px-4 py-4 flex justify-between items-center">
+    <h1 class="text-2xl font-bold">AgriMarket Nepal</h1>
+    <div class="space-x-4">
+      <a href="/user_login" class="px-4 py-2 bg-white text-green-700 rounded hover:bg-gray-100">Login</a>
+      <a href="/signup" class="px-4 py-2 bg-yellow-400 text-black rounded hover:bg-yellow-300">Signup</a>
+    </div>
+  </div>
+</header>
+
+
+  <!-- Hero Section -->
+
+  <section class="py-16 px-4 sm:px-8 relative bg-gray-50 dark:bg-gray-900 overflow-hidden">
+
+  <!-- Subtle background gradient / illustration -->
+  <div class="absolute inset-0 bg-gradient-to-r from-green-100 via-green-200 to-green-100 opacity-30 dark:from-green-900 dark:via-green-800 dark:to-green-900 pointer-events-none"></div>
+
+  <!-- Hero Heading -->
+  <div class="relative z-10 text-center mb-12">
+    <h2 class="text-4xl font-extrabold text-gray-800 dark:text-white mb-4">Empowering Farmers & Buyers</h2>
+    <p class="text-lg text-gray-600 dark:text-gray-300 max-w-xl mx-auto">
+      Connect with producers, explore fresh agricultural goods, and support local farming communities—all from one digital platform.
+    </p>
+  </div>
+
+  <!-- Quotes Cards -->
+  <div class="relative z-10 max-w-6xl mx-auto grid grid-cols-1 md:grid-cols-3 gap-8">
+
+    <!-- Card 1 -->
+    <div class="bg-white dark:bg-gray-800 p-6 rounded-xl shadow-lg hover:shadow-2xl transition duration-300">
+      <img class="w-30 h-30 mb-2 float-none object-cover shadow-md" src="{% static 'marketplace/images/organic.jpg' %}" alt="Eat Local">
+      <h3 class="text-xl font-semibold mb-4 text-green-700 flex items-center">
+        🌱 Go Organic
+      </h3>
+      <p class="text-gray-700 dark:text-gray-300">
+       Growing organic is a choice for your health and the planet. Support local farmers by choosing fresh, organic vegetables.”
+      </p>
+    </div>
+
+    <!-- Card 2 -->
+    <div class="bg-white dark:bg-gray-800 p-6 rounded-xl shadow-lg hover:shadow-2xl transition duration-300">
+       <img class="w-30 h-30 mb-2 float-none object-cover shadow-md" src="{% static 'marketplace/images/organic2.jpg' %}" alt="Eat Local">
+      <h3 class="text-xl font-semibold mb-4 text-green-700 flex items-center">
+        🥕 Fresh from Farms
+      </h3>
+      <p class="text-gray-700 dark:text-gray-300">
+        “The fresher the produce, the better the taste. Buy directly from farmers and enjoy vegetables packed with nutrients and flavor.”
+      </p>
+    </div>
+
+    <!-- Card 3 -->
+    <div class="bg-white dark:bg-gray-800 p-6 rounded-xl shadow-lg hover:shadow-2xl transition duration-300">
+       <img class="w-30 h-30 mb-2 float-none object-cover shadow-md" src="{% static 'marketplace/images/organic3.webp' %}" alt="Eat Local">
+      <h3 class="text-xl font-semibold mb-4 text-green-700 flex items-center">
+        🌾 Support Sustainability
+      </h3>
+      <p class="text-gray-700 dark:text-gray-300">
+        “Every organic purchase helps reduce chemicals in the soil, protects our ecosystem, and empowers sustainable farming in Nepal.”
+      </p>
+    </div>
+
+  </div>
+  <!-- Optional decorative floating leaves -->
+  <div class="absolute top-0 left-0 w-32 h-32 bg-green-200 rounded-full opacity-20 animate-bounce-slow pointer-events-none"></div>
+  <div class="absolute bottom-0 right-0 w-48 h-48 bg-green-300 rounded-full opacity-20 animate-bounce-slow pointer-events-none"></div>
+
+</section>
+
+<!-- Tailwind animation for floating decoration -->
+<style>
+@keyframes bounce-slow {
+  0%, 100% { transform: translateY(0); }
+  50% { transform: translateY(-10px); }
+}
+.animate-bounce-slow {
+  animation: bounce-slow 6cs ease-in-out infinite;
+}
+</style>
+
+
+  <!-- Features -->
+  <section class="bg-gray-100 dark:bg-gray-800 py-16">
+  
+  <div class="max-w-6xl mx-auto grid grid-cols-1 md:grid-cols-3 gap-8 px-4">
+
+    <!-- Card 1 -->
+    <div class="bg-white dark:bg-gray-900 rounded-xl p-8 shadow-lg hover:shadow-2xl transition duration-300 border-l-4 border-green-500">
+      <img class="w-30 h-30 mb-2 float-none object-cover shadow-md" src="{% static 'marketplace/images/organic4.jpg' %}" alt="Eat Local">
+      <h3 class="text-2xl font-bold mb-4 text-green-700 flex items-center gap-2">🥕 Eat Local, Grow Local</h3>
+      <p class="text-gray-700 dark:text-gray-300 text-base leading-relaxed">
+        Discover Nepal-grown vegetables, grains, and crops that reduce dependence on costly imports. <span class="font-semibold text-green-600">Buying local supports farmers, reduces carbon emissions, and promotes food security.</span>
+      </p>
+    </div>
+
+    <!-- Card 2 -->
+    <div class="bg-white dark:bg-gray-900 rounded-xl p-8 shadow-lg hover:shadow-2xl transition duration-300 border-l-4 border-yellow-500">
+      <img class="w-30 h-30 mb-2 float-none object-cover shadow-md" src="{% static 'marketplace/images/organic5.webp' %}" alt="Eat Local">
+      <h3 class="text-2xl font-bold mb-4 text-yellow-600 flex items-center gap-2">🧪 Eco-Friendly Pesticides</h3>
+      <p class="text-gray-700 dark:text-gray-300 text-base leading-relaxed">
+        Choose locally made bio-pesticides and organic treatments instead of harsh chemicals. <span class="font-semibold text-yellow-700">Protect soil health, maintain crop quality, and ensure safer food for every home.</span>
+      </p>
+    </div>
+
+    <!-- Card 3 -->
+    <div class="bg-white dark:bg-gray-900 rounded-xl p-8 shadow-lg hover:shadow-2xl transition duration-300 border-l-4 border-red-500">
+        <img class="w-35 h-45 mb-2 float-none object-cover shadow-md" src="{% static 'marketplace/images/organic6.jpg' %}" alt="Eat Local">
+      <h3 class="text-2xl font-bold mb-4 text-red-600 flex items-center gap-2">🍚 Support Local Grains</h3>
+      <p class="text-gray-700 dark:text-gray-300 text-base leading-relaxed">
+        Say NO to imported grains—<span class="font-semibold text-red-700">support Nepal’s farmers</span> by choosing local rice, wheat, and millet! 🌾
+      </p>
+    </div>
+
+  </div>
+
+</section>
+
+
+  <!-- Footer -->
+  <footer class="bg-green-700 text-white text-center py-6 mt-12">
+    &copy; 2025 AgriMarket Nepal. All rights reserved.
+  </footer>
+
+</body>
+</html>
